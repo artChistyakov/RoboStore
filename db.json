@@ -1,0 +1,75 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Andriy",
+            "sirname": "Moskalenko",
+            "photo_url": "https://raw.githubusercontent.com/artChistyakov/RoboStore/main/img/user1.png",
+            "balance": 1500
+        },
+        {
+            "id": 2,
+            "name": "Yuriy",
+            "sirname": "Berezovchuk",
+            "photo_url": "https://raw.githubusercontent.com/artChistyakov/RoboStore/main/img/user2.png",
+            "balance": 5790
+        },
+        {
+            "id": 3,
+            "name": "Cat",
+            "sirname": "Egyptian",
+            "photo_url": "https://raw.githubusercontent.com/artChistyakov/RoboStore/main/img/user3.jpg",
+            "balance": 0
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "name": "Смарт-годинник Pulse X",
+            "description": "AMOLED-екран, пульсометр, GPS та до 10 днів автономної роботи.",
+            "price": 2400,
+            "author_id": 1,
+            "photo_url": "https://raw.githubusercontent.com/artChistyakov/RoboStore/main/img/smartwatch.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Бездротові навушники AirPods Pro Style",
+            "description": "Активне шумозаглушення (ANC), прозорий режим та кейс із бездротовою зарядкою.",
+            "price": 1850,
+            "author_id": 3,
+            "photo_url": "https://raw.githubusercontent.com/artChistyakov/RoboStore/main/img/earbuds.png"
+        },
+        {
+            "id": 3,
+            "name": "Павербанк 20000 mAh PD 65W",
+            "description": "Швидка зарядка для ноутбуків та смартфонів, цифровий дисплей рівня заряду.",
+            "price": 1600,
+            "author_id": 2,
+            "photo_url": "https://raw.githubusercontent.com/artChistyakov/RoboStore/main/img/powerbank.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Портативна колонка SoundBoom",
+            "description": "Потужний бас 20 Вт, захист від води IPX7 та RGB-підсвітка.",
+            "price": 1200,
+            "author_id": 1,
+            "photo_url": "https://raw.githubusercontent.com/artChistyakov/RoboStore/main/img/speaker.png"
+        },
+        {
+            "id": 5,
+            "name": "Механічна клавіатура KeyPro 75%",
+            "description": "Компактна бездротова клавіатура з гарячою заміною свічів (Hot-Swap).",
+            "price": 2900,
+            "author_id": 3,
+            "photo_url": "https://raw.githubusercontent.com/artChistyakov/RoboStore/main/img/keyboard.jpg"
+        },
+        {
+            "id": 6,
+            "name": "Бездротова зарядка 3-в-1",
+            "description": "Магнітна станція для одночасної зарядки смартфона, годинника та навушників.",
+            "price": 1150,
+            "author_id": 2,
+            "photo_url": "https://raw.githubusercontent.com/artChistyakov/RoboStore/main/img/charger.jpeg"
+        }
+    ]
+}
